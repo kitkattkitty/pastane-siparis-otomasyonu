@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pastane Sipariş Otomasyonu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Arka plan video -->
+    <video autoplay muted loop id="arkaPlanVideo">
+        <source src="background.gif.mp4" type="video/mp4">
+    </video>
+
+    <!-- Ana kutu -->
+    <div class="container">
+
+        <!-- Başlık -->
+        <header>
+            <h1> kitty patisserie </h1>
+            <p>Pastane Sipariş Otomasyonu</p>
+        </header>
+
+        <!-- Menü -->
+        <nav>
+            <a href="#anasayfa">Ana Sayfa</a>
+            <a href="#menu">Menü</a>
+            <a href="#sepet">Sepet</a>
+            <a href="#siparis">Sipariş</a>
+            <a href="#iletisim">İletişim</a>
+             <a href="hakkinda.html">🍒Hakkında🍒</a>
+        </nav>
+
+        <!-- Ana sayfa -->
+        <section id="anasayfa" class="bolum">
+            <h2>Hoş Geldiniz ♡</h2>
+        </section>
+
+        <!-- Ürünler -->
+        <section id="menu" class="bolum">
+            <h2>Pastane Menüsü</h2>
+
+            <div class="urunler">
+
+                <div class="urun-kart">
+                    <img src="moonlit.png" alt="Moonlit Reverie">
+                    <h3>Moonlit Reverie</h3>
+
+<p>
+Lavanta tonlarında yumuşak cupcake,
+orman meyveli krema ve blueberry dokunuşu.
+</p>
+
+<span>100 TL</span>
+                    <button>Sepete Ekle</button>
+                </div>
+
+                <div class="urun-kart">
+                   <img src="lemon.png" alt="Lemon & Satin">
+                   <h3>Lemon & Satin</h3>
+
+<p>
+Limon kremalı yumuşak cheesecake,
+ferah narenciye dokunuşu ve hafif bisküvi tabanı.
+</p>
+
+<span>140 TL</span>
+                    <button>Sepete Ekle</button>
+                </div>
+
+                <div class="urun-kart">
+    <img src="bellebouquet.png" alt="Belle Bouquet">
+
+    <h3>Belle Bouquet</h3>
+
+    <p>
+    Kadifemsi cheesecake kreması,
+    taze blueberry taneleri ve
+    meyve sosuyla hazırlanmış özel tarif.
+    </p>
+
+    <span>160 TL</span>
+
+    <button>Sepete Ekle</button>
+</div>
+
+                <div class="urun-kart">
+    <img src="dollacademy.png" alt="Mint Doll">
+
+    <h3>Mint Doll</h3>
+
+    <p>
+    Naneli mousse katmanı,
+    yoğun çikolata kreması ve
+    kadifemsi brownie tabanıyla hazırlanır.
+    </p>
+
+    <span>150 TL</span>
+
+    <button>Sepete Ekle</button>
+</div>
+
+<div class="urun-kart">
+    <img src="honeymoonavenue.png" alt="Honeymoon Avenue">
+
+    <h3>Honeymoon Avenue</h3>
+
+    <p>
+    Yoğun çikolatalı katmanlar,
+    vişne dolgusu ve hafif krema ile
+    hazırlanan romantik pasta dilimi.
+    </p>
+
+    <span>170 TL</span>
+
+    <button>Sepete Ekle</button>
+</div>
+
+<div class="urun-kart">
+    <img src="foreverfaith.png" alt="Forever Pink">
+
+    <h3>Forever Pink</h3>
+
+    <p>
+    Taze çileklerle süslenmiş,
+    kat kat krema detaylarına sahip
+    özel tasarım butik kutlama pastası.
+    </p>
+
+    <span>600 TL</span>
+
+    <button>Sepete Ekle</button>
+</div>
+
+<div class="urun-kart">
+    <img src="dollette.png" alt="Dollette">
+
+    <h3>Dollette</h3>
+
+    <p>
+    Gül yapraklarıyla süslenmiş,
+    vanilyalı krema ve ahududu dolgulu
+    zarif butik pasta.
+    </p>
+
+    <span>220 TL</span>
+
+    <button>Sepete Ekle</button>
+</div>
+
+<div class="urun-kart">
+    <img src="babydoll.png" alt="Babydoll">
+
+    <h3>Babydoll</h3>
+
+    <p>
+    Kalp şeklinde tasarlanmış,
+    vanilyalı krema ve gül aromalı
+    özel kutlama pastası.
+    </p>
+
+    <span>280 TL</span>
+
+    <button>Sepete Ekle</button>
+</div>
+
+<div class="urun-kart">
+    <img src="fatiangel.png" alt="Angel">
+
+    <h3>Angel</h3>
+
+    <p>
+    Zarif gül detaylarıyla süslenmiş,
+    yumuşak vanilya kremalı ve özel günler için
+    hazırlanmış butik kutlama pastası.
+    </p>
+
+    <span>450 TL</span>
+
+    <button>Sepete Ekle</button>
+</div>
+
+
+
+
+
+
+            </div>
+        </section>
+
+        <!-- Sepet -->
+        <section id="sepet" class="bolum">
+    <h2>Sepet Bilgisi</h2>
+
+    <div class="sepet-kutu">
+        <ul id="sepetListesi">
+            <li>Henüz ürün eklenmedi.</li>
+        </ul>
+
+        <p><strong>Toplam Tutar:</strong> <span id="toplamTutar">0</span> TL</p>
+    </div>
+</section>
+           
+        <!-- Sipariş formu -->
+        <section id="siparis" class="bolum">
+            <h2>Sipariş Oluştur</h2>
+
+            <form>
+                <label>Ad Soyad</label>
+                <input type="text" placeholder="Adınızı giriniz">
+
+                <label>Telefon</label>
+                <input type="text" placeholder="Telefon numaranız">
+
+                <label>Adres</label>
+                <textarea placeholder="Teslimat adresinizi yazınız"></textarea>
+
+                <label>Sipariş Notu</label>
+                <textarea placeholder="Örn: çilek fazla olsun"></textarea>
+
+                <button type="button" onclick="siparisTamamla()">
+    Siparişi Tamamla
+</button>
+            </form>
+        </section>
+
+        <!-- İletişim -->
+        <section id="iletisim" class="bolum">
+            <h2>İletişim</h2>
+            <p>Adres: Isparta / Merkez</p>
+            <p>Telefon: 05xx xxx xx xx</p>
+            <p>E-posta: seymamutaf.2004@gmail.com </p>
+        </section>
+
+    </div>
+
+
+    <script>
+    let toplam = 0;
+    let sepetListesi = document.getElementById("sepetListesi");
+    let toplamTutar = document.getElementById("toplamTutar");
+
+    let butonlar = document.querySelectorAll(".urun-kart button");
+
+    butonlar.forEach(function(buton) {
+        buton.addEventListener("click", function() {
+            let kart = buton.parentElement;
+
+            let urunAdi = kart.querySelector("h3").innerText;
+            let fiyatYazisi = kart.querySelector("span").innerText;
+            let fiyat = parseInt(fiyatYazisi);
+
+            if (sepetListesi.innerText === "Henüz ürün eklenmedi.") {
+                sepetListesi.innerHTML = "";
+            }
+
+            let yeniUrun = document.createElement("li");
+            yeniUrun.innerText = urunAdi + " - " + fiyat + " TL";
+            sepetListesi.appendChild(yeniUrun);
+
+            toplam = toplam + fiyat;
+            toplamTutar.innerText = toplam;
+        });
+    });
+    function siparisTamamla() {
+    alert("🎂 Siparişiniz başarıyla alınmıştır. Bizi tercih ettiğiniz için teşekkür ederiz! 💖");
+}
+</script>
+
+
+</body>
+</html>
